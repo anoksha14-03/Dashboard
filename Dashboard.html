@@ -1,0 +1,82 @@
+.<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard</title>
+    <style>
+       @media screen and (min-width: 768px) {
+          .main{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+          }
+      } 
+      @media screen and (min-width:481px) and (max-width:767px) {
+        .main{
+            display:grid;
+            grid-template-columns: 1fr 1fr ;
+            justify-content: center;
+            align-items:center;
+        }
+        
+      }
+      @media screen and (max-width:480px){
+        .main{
+            display:flex;
+            flex-direction: column;
+            margin-top: 20px;
+            align-items: center;
+            justify-content: center;
+        }
+        
+      }
+        .c1{
+            height: 100px;
+            background-color: rgb(113,208,226);
+            width:100px ;
+            margin: 10px 0px;
+        }
+        .c2{
+            height: 100px;
+            background-color: rgb(47, 230, 126);
+            width:100px ;
+            margin: 10px 0px;
+        }
+        .c3{
+            height: 100px;
+            background-color: rgb(138, 33, 176);
+            width:100px ;
+            margin: 10px 0px;
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="c1">
+            <h3>HTML</h3>
+            <p>Designing Web pages</p>
+        </div>
+        <div class="c2">
+            <h3>CSS</h3>
+            <p>Styling Web pages</p>
+        </div>
+        <div class="c3">
+            <h3>JAVASCRIPT</h3>
+            <p>Dynamic web pages</p>
+        </div>
+        <div class="c1">
+            <h3>HTML</h3>
+            <p>Designing Web pages</p>
+        </div>
+        <div class="c2">
+            <h3>CSS</h3>
+            <p>Styling Web pages</p>
+        </div>
+        <div class="c3">
+            <h3>JAVASCRIPT</h3>
+            <p>Dynamic web pages</p>
+        </div>
+    </div>
+</body>
+</html>
